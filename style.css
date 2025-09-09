@@ -1,0 +1,672 @@
+
+
+
+html, body {
+    scroll-behavior:smooth;
+    transition: 5s;
+    
+}
+/* Section 1 */
+
+.section1{
+   margin-bottom: 400px;
+}
+
+.section1 .home-page-image{
+    width: 100%;
+    position: absolute;
+    top: -70px;
+    left: 0;
+}
+
+.section1 .logo{
+    z-index: 1;
+    position: relative;
+    top: 160px;
+    left: 100px;
+    opacity: 0.6;
+}
+
+.section1 .socials{
+    position: relative;
+    top: 140px;
+    left: 240px;
+}
+
+.section1 .socials i{
+    margin: 10px;
+    cursor: pointer;
+}
+
+.section1 .menu{
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    z-index:5;
+    transition: 2s;
+    left: 50%;
+    
+}
+
+
+/* Navbar */
+
+
+.side-navbar .close{
+    cursor: pointer;
+    float: right;
+    z-index: 2;
+    transition: 2s;
+    font-size: larger;
+    padding: 15px;
+}
+
+.side-navbar{
+    width: 0;
+    max-width: 300px;
+    background-color: black;
+    position: fixed;
+    z-index: 4;
+    top: 0;
+    height: 100%;
+    left: 0;
+    transition: 2s;
+    overflow: hidden;
+}
+
+.nav-links a {
+    position: relative;
+    top: 30px;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #fff;
+    display: block;
+    transition: 0.2s; 
+    left: -30px;
+}
+
+.nav-links a:hover {
+    background-color: #555; 
+    width: 100%;
+}
+/* About Us */
+
+.about-us-container{
+    position: relative;
+    display: flex;
+    width: 80%;
+    left: 10%;
+}
+
+.about-us-image img{
+    flex: 1;
+    height: 80%;
+}
+
+.about-us-text{
+    flex: 2;
+    margin-top: 200px;
+}
+
+.about-us-text h1,.about-us-text p{
+    text-align: center;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&family=Sometype+Mono&display=swap');
+
+.about-us-text h1{
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Roboto', sans-serif;
+    font-family: 'Sometype Mono', monospace;
+}
+
+.about-us-text p{
+    font-size: 20px;
+    color: #696969;
+}
+
+
+/* Animals */
+.animals-container{
+    background-color: #E5E5E5;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.animals-container .large-img img{
+    flex: 1;
+    width:70%;
+    margin: 60px ;
+}
+
+.animals-container .animals-images {
+    flex: 2;
+    margin: 60px;
+    display: inline-grid;
+    grid-template-columns: repeat(2, [col-start] 1fr);
+    grid-gap: 10px;
+}
+
+.animals-container .animals-images img  {
+   
+   width: 30%;
+}
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&family=Sometype+Mono&display=swap');
+
+.animals-container .animals-images .card-title  {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Roboto', sans-serif;
+    font-family: 'Sometype Mono', monospace;
+    font-weight: 100;
+    position: relative;
+    left: 10px;
+}
+
+/* treatments */
+.treatments-header{
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Roboto', sans-serif;
+    font-family: 'Sometype Mono', monospace;
+    margin-top: 90px;
+}
+
+.treatment-container{
+    margin-top: 60px;
+    margin-left: 190px;
+    display: flex;
+    justify-content: center;
+}
+
+.treatment-container .treatments-list{
+    flex: 1;
+}
+
+.treatment-container .treatments-img{
+    flex: 2;
+}
+
+.schedule-btn{
+    width: 600px;
+    padding: 20px;
+    margin-top: 30px;
+    margin-left: 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: larger;
+    background-color: rgb(81, 166, 223);
+    color: white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    
+}
+
+.treatment-container .treatments-img img{
+    width: 600px;
+    height: 400px;
+    margin-left: 30px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+
+
+.treatment-container .treatments-list button{
+    display: block;
+    width: 400px;
+    padding: 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: larger;
+    background-color: #696969;
+    color: white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:hover{
+    opacity: 0.6;
+}
+
+/* grooming */
+
+.groom-container .groom-img img{
+    
+    width: 80%;
+}
+
+/* adoption */
+
+
+.adoption-image img{
+   
+   width: 100%;
+}
+
+.adopt-text {
+    position: relative;
+    top: 300px;
+    width: 490px;
+    text-align: center; 
+    left: 40px;
+    opacity: .7;
+}
+
+.adopt-text h1 {
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: #333; 
+}
+
+
+.adopt-text p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: normal;
+    color: #555; 
+}
+
+
+/* supplies */
+.supplies-container {
+    display: flex;
+    margin-top: 50px;
+    width: 100%;
+   
+}
+
+.left-image {
+    flex: 1; 
+    width: 40%;
+
+}
+.left-image img {
+    width: 100%;
+  
+}
+
+
+.right-images {
+    flex: 1; /* Takes up the right side of the container */
+    display: flex;
+    flex-direction: column; /* Stacks the two images on top of each other */
+    width: 50%;
+}
+
+.right-images .round-img{
+    width: 50%;
+    margin-left: 200px;
+    margin-bottom:50px;
+}
+
+.right-images .top-image {
+    width: 80%;
+    border-radius: 50%;
+
+}
+
+.round-img h3{
+    color: #333; 
+    letter-spacing: 2px;
+}
+
+
+.right-images .bottom-image {
+    width:100%;
+ 
+}
+
+
+.left-image h2,.left-image p{
+    position: relative;
+    top: -900px;
+    color: #FFC0CB;
+    width: 300px;
+}
+
+.left-image h2{
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: #333; 
+    
+    
+}
+
+
+.left-image p{
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: normal;
+    color: #555; 
+}
+
+.bottom .text{
+    font-family: Arial, sans-serif;
+    font-weight: normal;
+    color: #555; 
+    width: 90%;
+    text-align: center;
+    position: relative;
+    top: -440px;
+    left: 40px;
+}
+
+/* emergency */
+
+
+
+.emergency img{
+    width: 100%;
+}
+
+.emergency .text{
+    position: relative;
+    top: -500px;
+    float: right;
+    width: 500px;
+}
+
+.emergency .text h1{
+    font-family: Arial, sans-serif;
+    font-size: 62px;
+    font-weight: bold;
+    color: #333; 
+}
+
+.emergency .text p{
+        font-family: Arial, sans-serif;
+        font-weight: normal;
+        color: #555; 
+        width: 90%;
+        font-size: 20px;
+        margin-bottom: 50px;
+}
+
+.emergency .text input{
+    width: 300px;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+}
+
+
+.emergency .text button{
+    width: 130px;
+    padding: 10px;
+    border: none;
+    color:rgba(255, 255, 255, 0.814);
+    background-color: #333;
+    font-size: 20px;
+}
+/* footer */
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+    margin-top: -5px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-info, .quick-links, .social-media {
+    flex: 1;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.contact-info h4, .quick-links h4, .social-media h4 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.contact-info p, .quick-links ul, .social-media ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.quick-links ul li {
+    margin-bottom: 8px;
+}
+
+.social-media ul li {
+    margin-bottom: 8px;
+}
+
+.social-media ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.social-media ul li a:hover {
+    color: #ffd700;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.copyright p {
+    font-size: 0.8rem;
+}
+
+
+.footer-content a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-content a:hover {
+    color: #ffd700;
+}
+
+.footer-content{
+    position: relative;
+    left:250px;
+
+}
+
+/* responsive */
+@media (max-width: 768px){
+    
+  .section1 .logo{
+    width: 50%;
+    top: 5px;
+    left: -20px;
+  }
+  .section1 .socials{
+    font-size: 0.1px;
+    top: -35px;
+    left: 60px;
+  }
+  .about-us-image {
+    position: relative;
+    top: -420px;
+    left: -50px;
+}
+    .about-us-image img{
+      height:40%;
+    }
+    .about-us-text{
+       
+        font-size: 11px;
+        position: relative;
+        left: -400px;
+        top: -630px
+        
+    }
+    .about-us-text h1,.about-us-text p{
+        text-align: start;
+        width: 270%;
+    }
+
+    .animals-container{
+        position: relative;
+        top: -840px;
+        display: flex;
+        justify-content: space-around;
+        flex-direction: column;
+    }
+
+    .animals-container .large-img img{
+        width: 100%;
+        margin: 0;
+    }
+
+    .animals-container .animals-images {
+        grid-template-columns: repeat(1, [col-start] 1fr);
+    }
+
+    .treatments-header{
+        position: relative;
+        top: -870px;
+    }
+
+    .treatment-container{
+        position: relative;
+        top: -870px;
+        left: -120px;
+       
+    }
+
+    .treatment-container .treatments-list button{
+        width: 200px;
+        font-size: smaller;
+        margin-bottom: -5px;
+    }
+
+    .treatment-container .treatments-img img{
+        width: 400px;
+        height: 200px;
+        position: relative;
+        top: 19px;
+    }
+    
+    .schedule-btn{
+        width: 400px;
+        font-size: small;
+    }
+
+    
+.adoption-image img{
+    position: relative;
+    top: -900px;
+ }
+
+ .adopt-text {
+    position: relative;
+    top: -690px;
+    z-index: 2;
+}
+
+.adopt-text h1 {
+    font-size: 24px;
+    position: relative;
+    left: -140px;
+}
+
+.adopt-text p {
+    font-size: 16px;
+    width: 280px;
+    left: -35px;
+    position: relative;
+}
+
+.supplies-container {
+    position: relative;
+    top: -900px;
+    width: 100%;
+   display: block;
+}
+.left-image {
+    width: 100%;
+}
+
+
+.left-image h2,.left-image p{
+    position: relative;
+    top: -850px;
+    width: 300px;
+    margin-left: 20px;
+}
+
+.right-images {
+    width: 100%;
+    position: relative;
+    top: -30px;
+}
+
+
+.emergency img{
+    position: relative;
+    top: -950px;
+}
+.emergency .text{
+    position: relative;
+    top: -1200px;
+    left: 140px;
+    margin-top: 20px;
+}
+.emergency .text h1{
+    font-size: 24px;
+}
+.emergency .text p{
+    font-size: 16px;
+    width: 50%;
+}
+.emergency .text input{
+    width: 150px;
+    padding: 5px;
+    font-size: 16px;
+    position: relative;
+    top: -40px;
+}
+
+
+.emergency .text button{
+    width: 100px;
+    padding: 5px;
+    font-size: 16px;
+    position: relative;
+    top: -40px;
+}
+
+footer{
+    position: relative;
+    top: -949px;
+    font-size: smaller;
+}
+.side-navbar{
+    width: 100%;
+    max-width: 100%;
+    height: 0;
+}
+
+.nav-links a {
+text-align: center;
+}
+
+}
+
